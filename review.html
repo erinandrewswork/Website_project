@@ -1,34 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light" data-font-theme="standard">
     <head>
+       
         <meta charset="utf-8"/>
         <title>Excellentreads</title>
+        <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <h>Excellentreads</h>
-        <h>Reviewer:</h>
+        
+        
+        <h1>Excellentreads</h1>
 
-        <label for="yourName">Name</label>
-        <input id="yourName" type="text">
+        <section class="reviewBox">
+        
+            <h2>Review:</h2>
 
-        <br>
+            <label for="yourName">Name</label>
+            <input id="yourName" type="text" class="details">
 
-        <label for="bookName">Book Name</label>
-        <input id="bookName" type="text">
+            
 
-        <br>
+            <label for="bookName">Book Name</label>
+            <input id="bookName" type="text" class="details">
 
-        <label for="review">Book Review</label>
-        <input id="review" type="range">
+        
 
-        <br> 
+            <label for="review">Book Review</label>
+            <input id="review" type="number" min="0" max="10" class="details">
 
-        <label for="summary">Summary</label>
-        <input id="summary" type="text">
+            
 
-        <br>
+            <label for="summary">Summary</label>
+            <textarea id="summary" name="summary" class="details"></textarea>
 
-        <button type="submit">Submit</button>
+        
+
+            <button type="submit" id="submit" class="details">Submit</button>
+        </section>
+        
+
+        <section class="sideBar">
+                
+
+            <label for="theme">Light/Dark</label>
+            <input type="checkbox" name="theme" class="theme">
+        </section>
+
+        <section class="bottomBar">
+            
+
+        </section
 
     </body>
 </html>

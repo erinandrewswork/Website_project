@@ -1,0 +1,106 @@
+/*openDyslexic is provided by the openDyslexic project available under the SIL-OFL license*/
+@font-face {
+    font-family: "OpenDyslexic-Regular";
+    src: url('fonts/opendyslexic-0.92/OpenDyslexic-Regular.otf')  format('opentype');
+}
+
+:root {
+    --backgroundColor: beige;
+    --textColor: black;
+    --textFontFamily: 'Times New Roman', Times, serif;
+    --boxColor: #004225;
+
+    
+}
+
+html[data-theme='light'] {
+    --backgroundColor: beige;
+    --textColor: black;
+    --boxColor: #004225;
+}
+
+html[data-theme='dark'] {
+    --backgroundColor: black;
+    --textColor: beige;
+}
+
+html[data-font-theme='standard'] {
+    --textFontFamily: 'Times New Roman', Times, serif;
+}
+
+html[data-font-theme='dyslexic'] {
+    --textFontFamily: OpenDyslexic-Regular;
+}
+
+
+
+
+@media (max-width: 767px) {
+    .sideBar {
+        display: none;
+        
+    }
+
+    .bottomBar {
+        display: block;
+    }
+}
+
+
+@media (min-width: 768px){
+    .bottomBar {
+        display: none;
+    }
+    
+    .sideBar {
+        display: block;
+        
+    }
+
+    
+}
+
+
+
+body {
+    display: flex;
+    background-color: var(--backgroundColor);
+    font-family: var(--textFontFamily);
+    margin: 0;
+    padding: 2rem;
+    
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+.reviewBox {
+    background-color: var(--boxColor);
+    border-radius: 15px;
+   
+}
+
+
+
+textarea {
+    width: 240px;
+    height: 120px;
+    resize: none; 
+}
+
+.details {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+    
+}
+
+
+.searchBar {
+    margin-left: 20px;
+}
+
+
+
+
+
