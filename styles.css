@@ -5,23 +5,23 @@
 }
 
 :root {
-    --backgroundColor: beige;
+    --backgroundColor: #F2EBE2;
     --textColor: black;
     --textFontFamily: 'Times New Roman', Times, serif;
-    --boxColor: #004225;
+    --boxColor: #51E764;
 
     
 }
 
 html[data-theme='light'] {
-    --backgroundColor: beige;
+    --backgroundColor: #F2EBE2;
     --textColor: black;
-    --boxColor: #004225;
+    --boxColor: #51E764;
 }
 
 html[data-theme='dark'] {
     --backgroundColor: black;
-    --textColor: beige;
+    --textColor: #F2EBE2;
 }
 
 html[data-font-theme='standard'] {
@@ -68,7 +68,7 @@ body {
     font-family: var(--textFontFamily);
     margin: 0;
     padding: 2rem;
-    
+    align-items: center;
     justify-content: center;
     flex-direction: column;
     
@@ -86,21 +86,35 @@ textarea {
     width: 240px;
     height: 120px;
     resize: none; 
+    margin-left: auto;
+
 }
 
 .details {
-    margin-top: 10px;
-    margin-bottom: 10px;
-    align-items: center;
+    margin: 10px;
     
 }
 
+#details1 {
+    margin-left: 10px;
+}
 
 .searchBar {
     margin-left: 20px;
 }
 
+.title {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 50px;
+    
+}
 
+#review2 {
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+}
 
-
-
+#submit {
+    margin-left: 115px;
+}
